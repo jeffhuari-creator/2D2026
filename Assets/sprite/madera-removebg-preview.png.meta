@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 6151ddcfc70a6d04db4342018e30e423
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3870682105554761825
+    second: madera-removebg-preview_0
+  - first:
+      213: -4195034853454964523
+    second: madera-removebg-preview_1
+  - first:
+      213: 3945805479033968340
+    second: madera-removebg-preview_2
+  - first:
+      213: 4638828845922114857
+    second: madera-removebg-preview_3
+  - first:
+      213: -6732821649352617972
+    second: madera-removebg-preview_4
+  - first:
+      213: -4383072250053713438
+    second: madera-removebg-preview_5
+  - first:
+      213: 8390127279954172065
+    second: madera-removebg-preview_6
+  - first:
+      213: 1165258987108345260
+    second: madera-removebg-preview_7
+  - first:
+      213: -4492167715484698210
+    second: madera-removebg-preview_8
+  - first:
+      213: -7222612355529600361
+    second: madera-removebg-preview_9
+  - first:
+      213: -3890099801611180685
+    second: madera-removebg-preview_10
+  - first:
+      213: -8237991975662845278
+    second: madera-removebg-preview_11
+  - first:
+      213: 2768280896189825967
+    second: madera-removebg-preview_12
+  - first:
+      213: -7823114408713546292
+    second: madera-removebg-preview_13
+  - first:
+      213: -1000183249164835018
+    second: madera-removebg-preview_14
+  - first:
+      213: 7654976463758010636
+    second: madera-removebg-preview_15
+  - first:
+      213: 5889064374499600093
+    second: madera-removebg-preview_16
+  - first:
+      213: 7259418733914549295
+    second: madera-removebg-preview_17
+  - first:
+      213: -3280116210059704484
+    second: madera-removebg-preview_18
+  - first:
+      213: -4724775272800307218
+    second: madera-removebg-preview_19
+  - first:
+      213: -6645125937398408042
+    second: madera-removebg-preview_20
+  - first:
+      213: -1610785390851902748
+    second: madera-removebg-preview_21
+  - first:
+      213: 1711670571682591497
+    second: madera-removebg-preview_22
+  - first:
+      213: -4421933148129580752
+    second: madera-removebg-preview_23
+  - first:
+      213: -3720866558070996100
+    second: madera-removebg-preview_24
+  - first:
+      213: -8792835380184043734
+    second: madera-removebg-preview_25
+  - first:
+      213: 2440152876537423819
+    second: madera-removebg-preview_26
+  - first:
+      213: -8145393181527205432
+    second: madera-removebg-preview_27
+  - first:
+      213: -5814062614444003891
+    second: madera-removebg-preview_28
+  - first:
+      213: 2511342082877673229
+    second: madera-removebg-preview_29
+  - first:
+      213: -5229859815058531576
+    second: madera-removebg-preview_30
+  - first:
+      213: -4915626462824731593
+    second: madera-removebg-preview_31
+  - first:
+      213: -580701919533802996
+    second: madera-removebg-preview_32
+  - first:
+      213: -5943611708617008239
+    second: madera-removebg-preview_33
+  - first:
+      213: -2188444736008639476
+    second: madera-removebg-preview_34
+  - first:
+      213: -3374584074394408807
+    second: madera-removebg-preview_35
+  - first:
+      213: 5621900120396202234
+    second: madera-removebg-preview_36
+  - first:
+      213: -1937108013382211612
+    second: madera-removebg-preview_37
+  - first:
+      213: -2869761957382906123
+    second: madera-removebg-preview_38
+  - first:
+      213: 3596717566759634277
+    second: madera-removebg-preview_39
+  - first:
+      213: 7770333488954362900
+    second: madera-removebg-preview_40
+  - first:
+      213: -4117776621450737035
+    second: madera-removebg-preview_41
+  - first:
+      213: -2056542132735085852
+    second: madera-removebg-preview_42
+  - first:
+      213: 7365550538076150251
+    second: madera-removebg-preview_43
+  - first:
+      213: 9174727995507504077
+    second: madera-removebg-preview_44
+  - first:
+      213: -4744986427293041737
+    second: madera-removebg-preview_45
+  - first:
+      213: -3180027959760068981
+    second: madera-removebg-preview_46
+  - first:
+      213: 8638719406638382469
+    second: madera-removebg-preview_47
+  - first:
+      213: -2682718003632294166
+    second: madera-removebg-preview_48
+  - first:
+      213: 8730191636503262130
+    second: madera-removebg-preview_49
+  - first:
+      213: 2390872607815932068
+    second: madera-removebg-preview_50
+  - first:
+      213: 6719920823365563046
+    second: madera-removebg-preview_51
+  - first:
+      213: -8049993062275053146
+    second: madera-removebg-preview_52
+  - first:
+      213: 1518481073515321022
+    second: madera-removebg-preview_53
+  - first:
+      213: 3193062507744925963
+    second: madera-removebg-preview_54
+  - first:
+      213: -7867757902789155407
+    second: madera-removebg-preview_55
+  - first:
+      213: 8824276484227645220
+    second: madera-removebg-preview_56
+  - first:
+      213: 8058714379595662141
+    second: madera-removebg-preview_57
+  - first:
+      213: -6622305268988362432
+    second: madera-removebg-preview_58
+  - first:
+      213: 4598420614800056590
+    second: madera-removebg-preview_59
+  - first:
+      213: -2588474760246815275
+    second: madera-removebg-preview_60
+  - first:
+      213: 4998353362827427662
+    second: madera-removebg-preview_61
+  - first:
+      213: -7148021471671922285
+    second: madera-removebg-preview_62
+  - first:
+      213: 325294917423720452
+    second: madera-removebg-preview_63
+  - first:
+      213: -5212703272477082423
+    second: madera-removebg-preview_64
+  - first:
+      213: -1207804543070363395
+    second: madera-removebg-preview_65
+  - first:
+      213: -8267290951540018107
+    second: madera-removebg-preview_66
+  - first:
+      213: 2828014196353882970
+    second: madera-removebg-preview_67
+  - first:
+      213: 67152950193183990
+    second: madera-removebg-preview_68
+  - first:
+      213: -9096233367982988631
+    second: madera-removebg-preview_69
+  - first:
+      213: 1413275363057275299
+    second: madera-removebg-preview_70
+  - first:
+      213: -681046273127223520
+    second: madera-removebg-preview_71
+  - first:
+      213: -8576472016391297273
+    second: madera-removebg-preview_72
+  - first:
+      213: -1220754144503373859
+    second: madera-removebg-preview_73
+  - first:
+      213: -4720860320148102308
+    second: madera-removebg-preview_74
+  - first:
+      213: 2538404326473644854
+    second: madera-removebg-preview_75
+  - first:
+      213: -2587145506131536315
+    second: madera-removebg-preview_76
+  - first:
+      213: -9044214001375622822
+    second: madera-removebg-preview_77
+  - first:
+      213: 8748732573856078770
+    second: madera-removebg-preview_78
+  - first:
+      213: 2708253363135260484
+    second: madera-removebg-preview_79
+  - first:
+      213: -8250066986891698716
+    second: madera-removebg-preview_80
+  - first:
+      213: -8060684535040706649
+    second: madera-removebg-preview_81
+  - first:
+      213: 4836120906696044942
+    second: madera-removebg-preview_82
+  - first:
+      213: 311032434158008184
+    second: madera-removebg-preview_83
+  - first:
+      213: -5359656270671075427
+    second: madera-removebg-preview_84
+  - first:
+      213: 7424283637874752825
+    second: madera-removebg-preview_85
+  - first:
+      213: 2027846277449167464
+    second: madera-removebg-preview_86
+  - first:
+      213: 4580752036969534844
+    second: madera-removebg-preview_87
+  - first:
+      213: 3499302443308185189
+    second: madera-removebg-preview_88
+  - first:
+      213: -9219827535310313840
+    second: madera-removebg-preview_89
+  - first:
+      213: -4015943498709765202
+    second: madera-removebg-preview_90
+  - first:
+      213: -1043655950081314763
+    second: madera-removebg-preview_91
+  - first:
+      213: 479425615060083344
+    second: madera-removebg-preview_92
+  - first:
+      213: 4326673904985591129
+    second: madera-removebg-preview_93
+  - first:
+      213: 94974592560657932
+    second: madera-removebg-preview_94
+  - first:
+      213: -8084314787625206510
+    second: madera-removebg-preview_95
+  - first:
+      213: -7002699135924263023
+    second: madera-removebg-preview_96
+  - first:
+      213: 6553706954115339270
+    second: madera-removebg-preview_97
+  - first:
+      213: -4579081514696467225
+    second: madera-removebg-preview_98
+  - first:
+      213: 7619672775688904228
+    second: madera-removebg-preview_99
+  - first:
+      213: 282528590801560251
+    second: madera-removebg-preview_100
+  - first:
+      213: -3751516976015268095
+    second: madera-removebg-preview_101
+  - first:
+      213: -6486752685740685973
+    second: madera-removebg-preview_102
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: madera-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 341
+        width: 134
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9782fbf123984ac0800000000000000
+      internalID: -3870682105554761825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madera-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 341
+        width: 120
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d81f6be60e38c5c0800000000000000
+      internalID: -4195034853454964523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madera-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 341
+        width: 107
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d61c9a6d2152c630800000000000000
+      internalID: 3945805479033968340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madera-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 341
+        width: 84
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92dd50ff14e606040800000000000000
+      internalID: 4638828845922114857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madera-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 279
+        width: 74
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a89bfdee48bf6470800000000000000
+      internalID: 8390127279954172065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madera-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 276
+        width: 78
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e997e07634d98a1c0800000000000000
+      internalID: -4492167715484698210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madera-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 273
+        width: 57
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375e52057d6930ac0800000000000000
+      internalID: -3890099801611180685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madera-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 270
+        width: 68
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa305efdec8ea6620800000000000000
+      internalID: 2768280896189825967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madera-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 219
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039263dea3322a2c0800000000000000
+      internalID: -4421933148129580752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madera-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 217
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c734c855493dc5cc0800000000000000
+      internalID: -3720866558070996100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madera-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 205
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2fa4a3eec299f580800000000000000
+      internalID: -8792835380184043734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: madera-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 218
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc729abdc1a2dd120800000000000000
+      internalID: 2440152876537423819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9b875c6e5dda1e245af02ca9863c2a47
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      madera-removebg-preview_0: -3870682105554761825
+      madera-removebg-preview_1: -4195034853454964523
+      madera-removebg-preview_10: -3890099801611180685
+      madera-removebg-preview_100: 282528590801560251
+      madera-removebg-preview_101: -3751516976015268095
+      madera-removebg-preview_102: -6486752685740685973
+      madera-removebg-preview_11: -8237991975662845278
+      madera-removebg-preview_12: 2768280896189825967
+      madera-removebg-preview_13: -7823114408713546292
+      madera-removebg-preview_14: -1000183249164835018
+      madera-removebg-preview_15: 7654976463758010636
+      madera-removebg-preview_16: 5889064374499600093
+      madera-removebg-preview_17: 7259418733914549295
+      madera-removebg-preview_18: -3280116210059704484
+      madera-removebg-preview_19: -4724775272800307218
+      madera-removebg-preview_2: 3945805479033968340
+      madera-removebg-preview_20: -6645125937398408042
+      madera-removebg-preview_21: -1610785390851902748
+      madera-removebg-preview_22: 1711670571682591497
+      madera-removebg-preview_23: -4421933148129580752
+      madera-removebg-preview_24: -3720866558070996100
+      madera-removebg-preview_25: -8792835380184043734
+      madera-removebg-preview_26: 2440152876537423819
+      madera-removebg-preview_27: -8145393181527205432
+      madera-removebg-preview_28: -5814062614444003891
+      madera-removebg-preview_29: 2511342082877673229
+      madera-removebg-preview_3: 4638828845922114857
+      madera-removebg-preview_30: -5229859815058531576
+      madera-removebg-preview_31: -4915626462824731593
+      madera-removebg-preview_32: -580701919533802996
+      madera-removebg-preview_33: -5943611708617008239
+      madera-removebg-preview_34: -2188444736008639476
+      madera-removebg-preview_35: -3374584074394408807
+      madera-removebg-preview_36: 5621900120396202234
+      madera-removebg-preview_37: -1937108013382211612
+      madera-removebg-preview_38: -2869761957382906123
+      madera-removebg-preview_39: 3596717566759634277
+      madera-removebg-preview_4: -6732821649352617972
+      madera-removebg-preview_40: 7770333488954362900
+      madera-removebg-preview_41: -4117776621450737035
+      madera-removebg-preview_42: -2056542132735085852
+      madera-removebg-preview_43: 7365550538076150251
+      madera-removebg-preview_44: 9174727995507504077
+      madera-removebg-preview_45: -4744986427293041737
+      madera-removebg-preview_46: -3180027959760068981
+      madera-removebg-preview_47: 8638719406638382469
+      madera-removebg-preview_48: -2682718003632294166
+      madera-removebg-preview_49: 8730191636503262130
+      madera-removebg-preview_5: -4383072250053713438
+      madera-removebg-preview_50: 2390872607815932068
+      madera-removebg-preview_51: 6719920823365563046
+      madera-removebg-preview_52: -8049993062275053146
+      madera-removebg-preview_53: 1518481073515321022
+      madera-removebg-preview_54: 3193062507744925963
+      madera-removebg-preview_55: -7867757902789155407
+      madera-removebg-preview_56: 8824276484227645220
+      madera-removebg-preview_57: 8058714379595662141
+      madera-removebg-preview_58: -6622305268988362432
+      madera-removebg-preview_59: 4598420614800056590
+      madera-removebg-preview_6: 8390127279954172065
+      madera-removebg-preview_60: -2588474760246815275
+      madera-removebg-preview_61: 4998353362827427662
+      madera-removebg-preview_62: -7148021471671922285
+      madera-removebg-preview_63: 325294917423720452
+      madera-removebg-preview_64: -5212703272477082423
+      madera-removebg-preview_65: -1207804543070363395
+      madera-removebg-preview_66: -8267290951540018107
+      madera-removebg-preview_67: 2828014196353882970
+      madera-removebg-preview_68: 67152950193183990
+      madera-removebg-preview_69: -9096233367982988631
+      madera-removebg-preview_7: 1165258987108345260
+      madera-removebg-preview_70: 1413275363057275299
+      madera-removebg-preview_71: -681046273127223520
+      madera-removebg-preview_72: -8576472016391297273
+      madera-removebg-preview_73: -1220754144503373859
+      madera-removebg-preview_74: -4720860320148102308
+      madera-removebg-preview_75: 2538404326473644854
+      madera-removebg-preview_76: -2587145506131536315
+      madera-removebg-preview_77: -9044214001375622822
+      madera-removebg-preview_78: 8748732573856078770
+      madera-removebg-preview_79: 2708253363135260484
+      madera-removebg-preview_8: -4492167715484698210
+      madera-removebg-preview_80: -8250066986891698716
+      madera-removebg-preview_81: -8060684535040706649
+      madera-removebg-preview_82: 4836120906696044942
+      madera-removebg-preview_83: 311032434158008184
+      madera-removebg-preview_84: -5359656270671075427
+      madera-removebg-preview_85: 7424283637874752825
+      madera-removebg-preview_86: 2027846277449167464
+      madera-removebg-preview_87: 4580752036969534844
+      madera-removebg-preview_88: 3499302443308185189
+      madera-removebg-preview_89: -9219827535310313840
+      madera-removebg-preview_9: -7222612355529600361
+      madera-removebg-preview_90: -4015943498709765202
+      madera-removebg-preview_91: -1043655950081314763
+      madera-removebg-preview_92: 479425615060083344
+      madera-removebg-preview_93: 4326673904985591129
+      madera-removebg-preview_94: 94974592560657932
+      madera-removebg-preview_95: -8084314787625206510
+      madera-removebg-preview_96: -7002699135924263023
+      madera-removebg-preview_97: 6553706954115339270
+      madera-removebg-preview_98: -4579081514696467225
+      madera-removebg-preview_99: 7619672775688904228
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

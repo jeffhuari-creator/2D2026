@@ -1,0 +1,325 @@
+fileFormatVersion: 2
+guid: 5cd331a8761c5e148821c4ad75bb36e3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4450731654089319719
+    second: LASER-removebg-preview (1)_0
+  - first:
+      213: 4597592262922959101
+    second: LASER-removebg-preview (1)_1
+  - first:
+      213: -8645292084964945907
+    second: LASER-removebg-preview (1)_2
+  - first:
+      213: 9180457159384615821
+    second: LASER-removebg-preview (1)_3
+  - first:
+      213: -3465540957000021905
+    second: LASER-removebg-preview (1)_4
+  - first:
+      213: 6859004528368020089
+    second: LASER-removebg-preview (1)_5
+  - first:
+      213: -1487115699316067040
+    second: LASER-removebg-preview (1)_6
+  - first:
+      213: 752635852142892485
+    second: LASER-removebg-preview (1)_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 80
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LASER-removebg-preview (1)_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 452
+        width: 13
+        height: 13
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725a490cbdc24cd30800000000000000
+      internalID: 4450731654089319719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LASER-removebg-preview (1)_1
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 431
+        width: 28
+        height: 29
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df87b95ddcdedcf30800000000000000
+      internalID: 4597592262922959101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LASER-removebg-preview (1)_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 365
+        width: 14
+        height: 91
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d001b2847a0c50880800000000000000
+      internalID: -8645292084964945907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LASER-removebg-preview (1)_3
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 275
+        width: 27
+        height: 185
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bcfc47529876f70800000000000000
+      internalID: 9180457159384615821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LASER-removebg-preview (1)_4
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 259
+        width: 30
+        height: 201
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68427f5cdce7efc0800000000000000
+      internalID: -3465540957000021905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LASER-removebg-preview (1)_5
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 223
+        width: 32
+        height: 237
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97aeb2a2744103f50800000000000000
+      internalID: 6859004528368020089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LASER-removebg-preview (1)_6
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 261
+        width: 15
+        height: 197
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025fb5a8624bc5be0800000000000000
+      internalID: -1487115699316067040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LASER-removebg-preview (1)_7
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 261
+        width: 11
+        height: 196
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c55334e156e17a00800000000000000
+      internalID: 752635852142892485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 641742fa56dc7ea47901b0dbaf441c0b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LASER-removebg-preview (1)_0: 4450731654089319719
+      LASER-removebg-preview (1)_1: 4597592262922959101
+      LASER-removebg-preview (1)_2: -8645292084964945907
+      LASER-removebg-preview (1)_3: 9180457159384615821
+      LASER-removebg-preview (1)_4: -3465540957000021905
+      LASER-removebg-preview (1)_5: 6859004528368020089
+      LASER-removebg-preview (1)_6: -1487115699316067040
+      LASER-removebg-preview (1)_7: 752635852142892485
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

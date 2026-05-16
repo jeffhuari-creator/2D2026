@@ -1,0 +1,739 @@
+fileFormatVersion: 2
+guid: 3bdd7727df6d46948ac80143fd923ab6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3764262953114125936
+    second: acido-removebg-preview_0
+  - first:
+      213: 1622359828749188424
+    second: acido-removebg-preview_1
+  - first:
+      213: 7364681901287317292
+    second: acido-removebg-preview_2
+  - first:
+      213: 3421576804502736241
+    second: acido-removebg-preview_3
+  - first:
+      213: 9089941318742185854
+    second: acido-removebg-preview_4
+  - first:
+      213: 4419132115447940045
+    second: acido-removebg-preview_5
+  - first:
+      213: 4762753183515571093
+    second: acido-removebg-preview_6
+  - first:
+      213: 9165953924116078408
+    second: acido-removebg-preview_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 25
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: acido-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 314
+        width: 73
+        height: 45
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099387eb9c6a2cbc0800000000000000
+      internalID: -3764262953114125936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 217
+        width: 75
+        height: 46
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d757a2ba7c38610800000000000000
+      internalID: 1622359828749188424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 120
+        width: 75
+        height: 46
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f9af16b2b943660800000000000000
+      internalID: 7364681901287317292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 14
+        width: 157
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d0a14b9f1eb7f20800000000000000
+      internalID: 3421576804502736241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 14
+        width: 158
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7716c40875f52e70800000000000000
+      internalID: 9089941318742185854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 14
+        width: 81
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc38bc4de39e35d30800000000000000
+      internalID: 4419132115447940045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 14
+        width: 79
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5937e4849c2b81240800000000000000
+      internalID: 4762753183515571093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 14
+        width: 79
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f598ad782043f70800000000000000
+      internalID: 9165953924116078408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 314
+        width: 74
+        height: 45
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1c5aef751e13a047b777ad7b81eae2d
+      internalID: 324166347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 314
+        width: 75
+        height: 45
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1f512dfc1ca4274db6c8a97fc8ac7a5
+      internalID: 936559325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 314
+        width: 75
+        height: 45
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53202609f1655da49ba195e50ac4eedb
+      internalID: 1566110979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 314
+        width: 75
+        height: 45
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27ecd18fbe7def1488e9bb2319b224c5
+      internalID: -1936146832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 314
+        width: 75
+        height: 45
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4666ed6d19a5ff941840fb290040bdad
+      internalID: 1587770048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 314
+        width: 74
+        height: 45
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0401025ba2fefec41a453adc17942228
+      internalID: 1958718230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 217
+        width: 74
+        height: 46
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e63a4c588f4ba6048b08cf38309b6030
+      internalID: -1340813483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 217
+        width: 75
+        height: 46
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2908344a29c0b0841b0aafbff4bc4a7e
+      internalID: -1425951014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 217
+        width: 75
+        height: 46
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a1f78ee94e522c4cbb6b66406fb04da
+      internalID: -929503647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 217
+        width: 75
+        height: 46
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9e7a4c574d659a4cb767f70d484a43e
+      internalID: 1826257913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 217
+        width: 74
+        height: 46
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e8fd6a071eb08a4888110bf8871ea0d
+      internalID: 1127841327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 217
+        width: 74
+        height: 46
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb403019866677b4892d35e4b56c7d10
+      internalID: 1429334215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 120
+        width: 74
+        height: 46
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9ce30b3fc7f47941ab10ba9399c37dc
+      internalID: 1156671467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 120
+        width: 74
+        height: 46
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee4439a7f3c898446872c0fadb58b0f7
+      internalID: 1174516170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 120
+        width: 74
+        height: 46
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7a0ee9994536234ba6b80e92c0738eb
+      internalID: -190008685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 120
+        width: 75
+        height: 46
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2087c04e4674cef429d6a6c06837c138
+      internalID: 1173350370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 120
+        width: 74
+        height: 46
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34dc78f9fd727214793f9937c620ddf0
+      internalID: 325740271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: acido-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 120
+        width: 74
+        height: 46
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efb77e6e968560444bd86fb5d1ddc2cb
+      internalID: -1882552938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ff96f495a59a9ea44b04cb7ab5091c87
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      acido-removebg-preview_0: -3764262953114125936
+      acido-removebg-preview_1: 1622359828749188424
+      acido-removebg-preview_10: 1566110979
+      acido-removebg-preview_11: -1936146832
+      acido-removebg-preview_12: 1587770048
+      acido-removebg-preview_13: 1958718230
+      acido-removebg-preview_14: -1340813483
+      acido-removebg-preview_15: -1425951014
+      acido-removebg-preview_16: -929503647
+      acido-removebg-preview_17: 1826257913
+      acido-removebg-preview_18: 1127841327
+      acido-removebg-preview_19: 1429334215
+      acido-removebg-preview_2: 7364681901287317292
+      acido-removebg-preview_20: 1156671467
+      acido-removebg-preview_21: 1174516170
+      acido-removebg-preview_22: -190008685
+      acido-removebg-preview_23: 1173350370
+      acido-removebg-preview_24: 325740271
+      acido-removebg-preview_25: -1882552938
+      acido-removebg-preview_3: 3421576804502736241
+      acido-removebg-preview_4: 9089941318742185854
+      acido-removebg-preview_5: 4419132115447940045
+      acido-removebg-preview_6: 4762753183515571093
+      acido-removebg-preview_7: 9165953924116078408
+      acido-removebg-preview_8: 324166347
+      acido-removebg-preview_9: 936559325
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
