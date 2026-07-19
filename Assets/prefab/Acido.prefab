@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: -1335602528815553565}
   m_Layer: 0
   m_Name: Acido
-  m_TagString: Acido
+  m_TagString: Enemigo
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -145,7 +145,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -1.1388284}
+  m_Offset: {x: -0.011252403, y: -1.1388284}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 1}
@@ -155,5 +155,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.92, y: 1.3223431}
+  m_Size: {x: 2.5073757, y: 1.3223431}
   m_EdgeRadius: 0

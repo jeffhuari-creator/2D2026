@@ -10,6 +10,7 @@ TagManager:
   - Cilindro
   - Enemigo
   - hazard
+  - Destructible
   layers:
   - Default
   - TransparentFX

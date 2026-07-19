@@ -34,32 +34,33 @@ public class MuertePlayer : MonoBehaviour
     }
 
     void Morir()
+{
+    estaMuerto = true;
+
+    if (anim != null)
     {
-        estaMuerto = true;
-
-        if (anim != null)
-        {
-            anim.SetTrigger("morir"); 
-        }
-
-        if (rb != null)
-        {
-            rb.linearVelocity = Vector2.zero;
-            rb.bodyType = RigidbodyType2D.Kinematic;
-        }
-
-        if (GetComponent<MovPlayer>() != null)
-        {
-            GetComponent<MovPlayer>().enabled = false; 
-        }
-
-        Invoke("ReiniciarEscena", 2f);
+        anim.SetTrigger("morir"); 
     }
 
-    void ReiniciarEscena()
+    if (rb != null)
     {
-        UnityEngine.SceneManagement.SceneManager.LoadScene(
-            UnityEngine.SceneManagement.SceneManager.GetActiveScene().name
-        );
+        rb.linearVelocity = Vector2.zero;
+        rb.bodyType = RigidbodyType2D.Dynamic;
     }
+
+    if (GetComponent<MovPlayer>() != null)
+    {
+        GetComponent<MovPlayer>().enabled = false; 
+    }
+
+    StartCoroutine(EsperarYReiniciar(2f));
+}
+
+System.Collections.IEnumerator EsperarYReiniciar(float tiempo)
+{
+    yield return new WaitForSeconds(tiempo);
+    UnityEngine.SceneManagement.SceneManager.LoadScene(
+        UnityEngine.SceneManagement.SceneManager.GetActiveScene().name
+    );
+}
 }

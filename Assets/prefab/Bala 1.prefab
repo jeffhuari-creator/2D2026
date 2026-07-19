@@ -165,4 +165,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0c44b716bbc8e3b4cadc40a2fa048476, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  tiempoDeVida: 3
+  tiempoDeVida: 1
+  danoBala: 10

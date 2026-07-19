@@ -3,6 +3,7 @@ using UnityEngine;
 public class Bala : MonoBehaviour
 {
     [SerializeField] private float tiempoDeVida = 3f;
+    [SerializeField] private int danoBala = 10;
 
     void Start()
     {
@@ -11,23 +12,25 @@ public class Bala : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D otro)
     {
-        if (otro.CompareTag("Player")) 
-        {
-            return; 
-        }
+        if (otro.CompareTag("Player") || otro.gameObject.name == "topecamara") return;
 
-        if (otro.gameObject.name == "topecamara")
+        PuntoDebil ojoNormal = otro.GetComponent<PuntoDebil>();
+        if (ojoNormal != null)
         {
+            ojoNormal.RecibirDanioEnOjo(danoBala);
+            Destroy(gameObject);
             return;
         }
 
-        if (otro.CompareTag("Suelo"))
+        PuntoDebilJefe ojito = otro.GetComponent<PuntoDebilJefe>();
+        if (ojito != null)
         {
+            ojito.RecibirDanioEnOjo(danoBala);
             Destroy(gameObject);
-            return; 
+            return;
         }
 
-        if (otro.CompareTag("Cilindro"))
+        if (otro.CompareTag("Suelo") || otro.CompareTag("Cilindro"))
         {
             Destroy(gameObject);
             return;

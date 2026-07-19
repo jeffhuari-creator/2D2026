@@ -3,63 +3,51 @@ using UnityEngine;
 public class Parallax : MonoBehaviour
 {
     public Transform camara;
-    public float velocidadParallax = 0.5f;
-    public Transform segmento1;
-    public Transform segmento2;
+    [Range(0f, 1f)] public float velocidadParallaxX = 0.7f;
+    [Range(0f, 1f)] public float velocidadParallaxY = 0.1f; 
+
+    public Transform segmentoIzquierdo;
+    public Transform segmentoCentro;
+    public Transform segmentoDerecho;
 
     private float anchoSegmento;
-    private Vector3 ultimaPosicionCamara;
+    private Vector3 posicionInicialFondo;
 
     void Start()
     {
-        if (camara == null)
-            camara = Camera.main.transform;
+        if (camara == null) camara = Camera.main.transform;
+        posicionInicialFondo = transform.position;
 
-        SpriteRenderer sr = segmento1.GetComponent<SpriteRenderer>();
-        anchoSegmento = sr.bounds.size.x;
-
-        ultimaPosicionCamara = camara.position;
+        SpriteRenderer sr = segmentoCentro.GetComponent<SpriteRenderer>();
+        if (sr != null) anchoSegmento = sr.bounds.size.x;
     }
 
-    void Update()
+    void LateUpdate()
     {
-        MoverParallax();
-        ReciclarSegmentos();
+        float distanciaX = camara.position.x * velocidadParallaxX;
+        float distanciaY = camara.position.y * velocidadParallaxY;
+        transform.position = new Vector3(posicionInicialFondo.x + distanciaX, posicionInicialFondo.y + distanciaY, transform.position.z);
 
-        ultimaPosicionCamara = camara.position;
-    }
+        float camX = camara.position.x;
 
-    void MoverParallax()
-    {
-        float deltaX = camara.position.x - ultimaPosicionCamara.x;
-
-        transform.position += Vector3.right * (deltaX * velocidadParallax);
-    }
-
-    void ReciclarSegmentos()
-    {
-        Transform izquierda;
-        Transform derecha;
-
-        if (segmento1.position.x < segmento2.position.x)
+        if (camX > segmentoCentro.position.x + (anchoSegmento / 2))
         {
-            izquierda = segmento1;
-            derecha = segmento2;
-        }
-        else
-        {
-            izquierda = segmento2;
-            derecha = segmento1;
+            segmentoIzquierdo.position = new Vector3(segmentoDerecho.position.x + anchoSegmento, segmentoIzquierdo.position.y, segmentoIzquierdo.position.z);
+            
+            Transform temp = segmentoIzquierdo;
+            segmentoIzquierdo = segmentoCentro;
+            segmentoCentro = segmentoDerecho;
+            segmentoDerecho = temp;
         }
 
-        if (camara.position.x - izquierda.position.x > anchoSegmento)
+        else if (camX < segmentoCentro.position.x - (anchoSegmento / 2))
         {
-            izquierda.position = new Vector3(
-                derecha.position.x + anchoSegmento,
-                izquierda.position.y,
-                izquierda.position.z
-            );
+            segmentoDerecho.position = new Vector3(segmentoIzquierdo.position.x - anchoSegmento, segmentoDerecho.position.y, segmentoDerecho.position.z);
+            
+            Transform temp = segmentoDerecho;
+            segmentoDerecho = segmentoCentro;
+            segmentoCentro = segmentoIzquierdo;
+            segmentoIzquierdo = temp;
         }
     }
 }
-  

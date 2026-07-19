@@ -18,7 +18,7 @@ public class Madera : MonoBehaviour
     }
 
     void OnTriggerEnter2D(Collider2D other) {
-        if (other.CompareTag("Acido")) {
+        if (other.CompareTag("Enemigo")) {
             anim.SetTrigger("incinerar");
 
             rb.linearVelocity = Vector2.zero;
